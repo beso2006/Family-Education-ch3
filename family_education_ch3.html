@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التربية الأسرية - الفصل الثالث 🏠</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sand: #F5E6C8;
+  --sand-dark: #E8D5A3;
+  --sand-light: #FDF4E3;
+  --ocean: #0077B6;
+  --ocean-light: #90E0EF;
+  --ocean-deep: #023E8A;
+  --ocean-mid: #0096C7;
+  --shore: #48CAE4;
+  --gold: #F4A261;
+  --coral: #E76F51;
+  --green: #2D6A4F;
+  --green-light: #52B788;
+  --purple: #7B2D8B;
+  --yellow: #FFD60A;
+  --white: #FFFFFF;
+  --text-dark: #1A1A2E;
+  --text-mid: #2D3561;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  background: var(--sand-light);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* ===== HERO HEADER ===== */
+.hero {
+  background: linear-gradient(135deg, #F4A261 0%, #E76F51 40%, #7B2D8B 100%);
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse at center, rgba(255,255,255,0.1) 0%, transparent 60%);
+  animation: shimmer 4s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.5; }
+  50% { transform: scale(1.1) rotate(5deg); opacity: 1; }
+}
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 900;
+  color: white;
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 1;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.9);
+  margin-top: 10px;
+  position: relative;
+  z-index: 1;
+}
+.progress-bar-wrapper {
+  margin: 20px auto 0;
+  max-width: 400px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50px;
+  padding: 4px;
+  position: relative;
+  z-index: 1;
+}
+.progress-bar {
+  height: 16px;
+  background: linear-gradient(90deg, #FFD60A, #52B788);
+  border-radius: 50px;
+  width: 0%;
+  transition: width 0.6s ease;
+  position: relative;
+}
+.progress-bar::after {
+  content: '⭐';
+  position: absolute;
+  right: -8px;
+  top: -4px;
+  font-size: 20px;
+}
+.progress-label {
+  color: white;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  font-weight: 600;
+}
+.stars-display {
+  font-size: 1.5rem;
+  margin-top: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== SECTION LABELS ===== */
+.zone-label {
+  text-align: center;
+  padding: 15px 20px 5px;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* ===== LAND ZONE (Upper - Sandy) ===== */
+.land-zone {
+  background: linear-gradient(180deg, #FDF4E3 0%, #F5E6C8 70%, #E8D5A3 100%);
+  padding: 20px 15px 0;
+  position: relative;
+}
+.land-zone .zone-label { color: #8B5E3C; }
+
+/* ===== WAVE SEPARATOR ===== */
+.wave-section {
+  position: relative;
+  background: linear-gradient(180deg, #E8D5A3 0%, #48CAE4 100%);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.wave-svg { display: block; width: 100%; }
+.boat-container {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  animation: bob 3s ease-in-out infinite;
+  text-align: center;
+}
+@keyframes bob {
+  0%, 100% { transform: translateX(-50%) translateY(0px) rotate(-1deg); }
+  50% { transform: translateX(-50%) translateY(-8px) rotate(1deg); }
+}
+.boat {
+  background: linear-gradient(135deg, #8B5E3C, #A0522D);
+  border-radius: 0 0 40px 40px;
+  padding: 8px 20px 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  position: relative;
+  min-width: 260px;
+}
+.boat::before {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-top: 12px solid #A0522D;
+}
+.boat-mast {
+  position: absolute;
+  top: -50px;
+  right: 30px;
+  width: 4px;
+  height: 50px;
+  background: #5D3A1A;
+}
+.boat-sail {
+  position: absolute;
+  top: -48px;
+  right: 14px;
+  width: 0;
+  height: 0;
+  border-left: 24px solid transparent;
+  border-right: 0px solid transparent;
+  border-bottom: 40px solid rgba(255,255,255,0.85);
+}
+.boat-text {
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ===== OCEAN ZONE (Lower - Blue) ===== */
+.ocean-zone {
+  background: linear-gradient(180deg, #48CAE4 0%, #0096C7 30%, #0077B6 70%, #023E8A 100%);
+  padding: 20px 15px 0;
+  position: relative;
+}
+.ocean-zone::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.ocean-zone .zone-label { color: #ffffff; }
+
+/* ===== LESSON CARDS GRID ===== */
+.lessons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 15px;
+  padding: 15px 5px 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ===== LESSON BUTTON (Land Style) ===== */
+.lesson-btn {
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  width: 100%;
+  transition: transform 0.2s;
+}
+.lesson-btn:hover { transform: translateY(-5px) scale(1.03); }
+.lesson-btn:active { transform: scale(0.97); }
+
+.land-card {
+  background: white;
+  border-radius: 20px;
+  padding: 18px 12px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(139,94,60,0.2);
+  border: 3px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.land-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--gold), var(--coral));
+}
+.land-card.unlocked { border-color: var(--green-light); }
+.land-card.completed {
+  border-color: var(--green);
+  background: linear-gradient(135deg, #f0fff4, white);
+}
+.land-card.locked { opacity: 0.6; filter: grayscale(0.5); cursor: not-allowed; }
+.land-card .card-icon { font-size: 2.2rem; display: block; margin-bottom: 8px; }
+.land-card .card-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.4;
+}
+.land-card .card-num {
+  font-size: 0.7rem;
+  color: var(--coral);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.card-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: var(--green);
+  color: white;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+.completed .card-badge { display: flex; }
+
+/* ===== OCEAN CARD ===== */
+.ocean-card {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255,255,255,0.25);
+  border-radius: 20px;
+  padding: 18px 12px;
+  text-align: center;
+  transition: border-color 0.3s, background 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.ocean-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--shore), var(--ocean-light));
+}
+.ocean-card.unlocked { border-color: rgba(144,224,239,0.6); background: rgba(255,255,255,0.18); }
+.ocean-card.completed { border-color: var(--yellow); background: rgba(255,214,10,0.15); }
+.ocean-card.locked { opacity: 0.5; cursor: not-allowed; }
+.ocean-card .card-icon { font-size: 2.2rem; display: block; margin-bottom: 8px; }
+.ocean-card .card-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.4;
+}
+.ocean-card .card-num {
+  font-size: 0.7rem;
+  color: var(--ocean-light);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+/* ===== MODAL OVERLAY ===== */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.3s ease;
+  overflow-y: auto;
+  padding: 20px 15px;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal-overlay.active { display: flex; align-items: flex-start; justify-content: center; }
+
+.modal {
+  background: white;
+  border-radius: 24px;
+  max-width: 700px;
+  width: 100%;
+  position: relative;
+  animation: slideUp 0.4s cubic-bezier(0.34,1.56,0.64,1);
+  overflow: hidden;
+  margin: auto;
+}
+@keyframes slideUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.modal-header {
+  background: linear-gradient(135deg, var(--gold), var(--coral));
+  padding: 20px 55px 20px 20px;
+  position: relative;
+}
+.modal-header.ocean-header {
+  background: linear-gradient(135deg, var(--ocean-mid), var(--ocean-deep));
+}
+.modal-header h2 {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+.modal-header .modal-icon {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  display: block;
+}
+.close-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: rgba(255,255,255,0.3);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: white;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.close-btn:hover { background: rgba(255,255,255,0.5); }
+
+.modal-body {
+  padding: 20px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* ===== LESSON CONTENT ===== */
+.lesson-section {
+  margin-bottom: 20px;
+}
+.lesson-section h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--ocean-deep);
+  margin-bottom: 10px;
+  border-right: 4px solid var(--gold);
+  padding-right: 10px;
+}
+.lesson-section p, .lesson-section li {
+  font-size: 0.9rem;
+  line-height: 1.9;
+  color: #333;
+}
+.lesson-section ul { padding-right: 20px; margin-top: 8px; }
+.lesson-section li { margin-bottom: 6px; }
+
+.key-points {
+  background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+  border: 2px solid var(--green-light);
+  border-radius: 16px;
+  padding: 15px;
+  margin-top: 15px;
+}
+.key-points h4 {
+  color: var(--green);
+  font-weight: 800;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+.key-points li {
+  font-size: 0.85rem;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.exam-tips {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  padding: 15px;
+  margin-top: 12px;
+}
+.exam-tips h4 {
+  color: #92400e;
+  font-weight: 800;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+.exam-tips li {
+  font-size: 0.85rem;
+  color: #78350f;
+  font-weight: 600;
+}
+
+.complete-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--green), var(--green-light));
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 15px rgba(45,106,79,0.4);
+}
+.complete-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(45,106,79,0.5); }
+
+/* ===== TREASURE / QUIZ SECTION ===== */
+.treasure-zone {
+  background: linear-gradient(180deg, #023E8A 0%, #1A1A2E 100%);
+  padding: 30px 15px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.treasure-zone::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at 20% 50%, rgba(255,214,10,0.1) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 50%, rgba(231,111,81,0.1) 0%, transparent 50%);
+}
+.treasure-header {
+  text-align: center;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+.treasure-header h2 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 900;
+  color: var(--yellow);
+  text-shadow: 0 0 20px rgba(255,214,10,0.5);
+}
+.treasure-header p {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.95rem;
+  margin-top: 8px;
+}
+
+/* Quiz Tabs */
+.quiz-tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+.quiz-tab {
+  padding: 8px 16px;
+  border-radius: 50px;
+  border: 2px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.1);
+  color: white;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.quiz-tab.active, .quiz-tab:hover {
+  background: var(--yellow);
+  color: var(--text-dark);
+  border-color: var(--yellow);
+}
+
+/* Quiz Container */
+.quiz-container {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.quiz-panel { display: none; }
+.quiz-panel.active { display: block; }
+
+/* Question Card */
+.q-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 14px;
+  transition: background 0.3s;
+}
+.q-card:hover { background: rgba(255,255,255,0.12); }
+
+.q-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.q-num {
+  background: var(--yellow);
+  color: var(--text-dark);
+  font-weight: 900;
+  font-size: 0.8rem;
+  padding: 3px 8px;
+  border-radius: 8px;
+  white-space: nowrap;
+  min-width: 40px;
+  text-align: center;
+}
+.q-diff {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.diff-easy { background: rgba(82,183,136,0.3); color: #52B788; }
+.diff-medium { background: rgba(244,162,97,0.3); color: #F4A261; }
+.diff-hard { background: rgba(231,111,81,0.3); color: #E76F51; }
+.diff-vhard { background: rgba(123,45,139,0.3); color: #C084FC; }
+
+.q-text {
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.7;
+  flex: 1;
+}
+
+/* True/False options */
+.tf-options {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.tf-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  color: white;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.tf-btn:hover { background: rgba(255,255,255,0.18); }
+.tf-btn.correct { background: rgba(82,183,136,0.4); border-color: #52B788; }
+.tf-btn.wrong { background: rgba(231,111,81,0.4); border-color: #E76F51; }
+
+/* MCQ options */
+.mcq-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+.mcq-btn {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 2px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.07);
+  color: rgba(255,255,255,0.9);
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: right;
+  transition: all 0.2s;
+}
+.mcq-btn:hover { background: rgba(255,255,255,0.15); }
+.mcq-btn.correct { background: rgba(82,183,136,0.4); border-color: #52B788; color: white; }
+.mcq-btn.wrong { background: rgba(231,111,81,0.4); border-color: #E76F51; color: white; }
+
+/* Essay accordion */
+.essay-toggle {
+  padding: 10px 15px;
+  background: rgba(255,214,10,0.15);
+  border: 1px solid rgba(255,214,10,0.3);
+  border-radius: 10px;
+  color: var(--yellow);
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  text-align: right;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+.essay-toggle:hover { background: rgba(255,214,10,0.25); }
+.essay-answer {
+  display: none;
+  background: rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-top: 8px;
+  color: rgba(255,255,255,0.85);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  border-right: 3px solid var(--yellow);
+}
+.essay-answer.open { display: block; animation: fadeIn 0.3s ease; }
+
+/* Feedback toast */
+.feedback-toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: white;
+  border-radius: 16px;
+  padding: 12px 25px;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  z-index: 9999;
+  transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1);
+  white-space: nowrap;
+}
+.feedback-toast.show { transform: translateX(-50%) translateY(0); }
+.feedback-toast.success { border-right: 5px solid var(--green); color: var(--green); }
+.feedback-toast.error { border-right: 5px solid var(--coral); color: var(--coral); }
+
+/* Score counter */
+.score-display {
+  text-align: center;
+  margin: 15px 0;
+  color: var(--yellow);
+  font-size: 1.1rem;
+  font-weight: 800;
+  position: relative;
+  z-index: 1;
+}
+
+/* Difficulty badges */
+.diff-legend {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+.diff-legend span {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+/* Ocean stars floating */
+.ocean-stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.star-float {
+  position: absolute;
+  font-size: 1rem;
+  opacity: 0.15;
+  animation: floatUp 8s ease-in-out infinite;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0.15; }
+  50% { opacity: 0.3; }
+  100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .lessons-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .land-card .card-icon, .ocean-card .card-icon { font-size: 1.8rem; }
+  .modal-body { max-height: 65vh; }
+  .quiz-tabs { gap: 5px; }
+  .quiz-tab { padding: 6px 10px; font-size: 0.75rem; }
+}
+
+.section-divider {
+  text-align: center;
+  padding: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: 8px;
+  margin: 0 5px 10px;
+  grid-column: 1 / -1;
+}
+.divider-sand { background: rgba(139,94,60,0.1); color: #8B5E3C; }
+.divider-ocean { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.8); }
+
+.info-box {
+  background: rgba(255,255,255,0.1);
+  border-right: 3px solid var(--ocean-light);
+  padding: 10px 14px;
+  border-radius: 0 10px 10px 0;
+  margin: 8px 0;
+  font-size: 0.85rem;
+  color: rgba(0,0,40,0.8);
+}
+.info-box.ocean-info {
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.85);
+  border-color: var(--shore);
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  margin: 2px;
+}
+.tag-orange { background: rgba(244,162,97,0.2); color: #c2410c; }
+.tag-blue { background: rgba(0,150,199,0.15); color: var(--ocean-deep); }
+.tag-green { background: rgba(82,183,136,0.2); color: var(--green); }
+
+/* Confetti particles */
+@keyframes confettiFall {
+  0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}
+.confetti-piece {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 9998;
+  animation: confettiFall 2s ease forwards;
+}
+
+/* Footer */
+.footer {
+  background: #0A0A1A;
+  color: rgba(255,255,255,0.4);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.8rem;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO HEADER -->
+<div class="hero">
+  <h1>🏠 التربية الأسرية</h1>
+  <p>📚 الفصل الثالث: مهارات الأسرة لتربية أطفال ذوي الاحتياجات الخاصة</p>
+  <div class="progress-bar-wrapper">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  <div class="progress-label">تقدمك: <span id="progressText">0</span> / 12 درس مكتمل</div>
+  <div class="stars-display" id="starsDisplay">⭐⭐⭐⭐⭐</div>
+</div>
+
+<!-- ===== LAND ZONE ===== -->
+<div class="land-zone">
+  <div class="zone-label">☀️ منطقة اليابسة — دروس النصف الأول</div>
+  <div class="lessons-grid">
+    <div class="section-divider divider-sand">🌱 مهارات الأسرة الأساسية</div>
+
+    <button class="lesson-btn" onclick="openLesson(1)">
+      <div class="land-card unlocked" id="card1">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🤝</span>
+        <div class="card-num">درس 1</div>
+        <div class="card-title">مهارات الأسرة في التكيف والدمج</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(2)">
+      <div class="land-card unlocked" id="card2">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">💝</span>
+        <div class="card-num">درس 2</div>
+        <div class="card-title">الدعم العاطفي والحماية المتوازنة</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(3)">
+      <div class="land-card unlocked" id="card3">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🎓</span>
+        <div class="card-num">درس 3</div>
+        <div class="card-title">التعليم والتأهيل والاستقلالية</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(4)">
+      <div class="land-card unlocked" id="card4">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🌊</span>
+        <div class="card-num">درس 4</div>
+        <div class="card-title">مراحل تقبل الأسرة لإعاقة الطفل</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(5)">
+      <div class="land-card unlocked" id="card5">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🧑‍🤝‍🧑</span>
+        <div class="card-num">درس 5</div>
+        <div class="card-title">دعم الأسر وصحة الوالدين</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(6)">
+      <div class="land-card unlocked" id="card6">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🌿</span>
+        <div class="card-num">درس 6</div>
+        <div class="card-title">العوامل المؤثرة في التنشئة الاجتماعية</div>
+      </div>
+    </button>
+  </div>
+</div>
+
+<!-- ===== WAVE SEPARATOR ===== -->
+<div class="wave-section" style="height:120px;">
+  <svg class="wave-svg" viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" style="position:absolute;bottom:0;">
+    <path d="M0,40 C360,100 720,0 1080,60 C1260,90 1380,30 1440,50 L1440,120 L0,120 Z" fill="#0096C7" opacity="0.6"/>
+    <path d="M0,60 C400,20 800,100 1200,40 C1340,20 1400,70 1440,60 L1440,120 L0,120 Z" fill="#0077B6" opacity="0.8"/>
+    <path d="M0,80 C300,50 600,90 900,65 C1100,48 1300,85 1440,70 L1440,120 L0,120 Z" fill="#023E8A"/>
+  </svg>
+
+  <div class="boat-container">
+    <div class="boat">
+      <div class="boat-mast"></div>
+      <div class="boat-sail"></div>
+      <div class="boat-text">⛵ محطة الاستراحة<br>هنا ينتهي هدفك لليوم 🛑</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== OCEAN ZONE ===== -->
+<div class="ocean-zone">
+  <div style="position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;overflow:hidden;">
+    <div class="star-float" style="left:10%;top:30%;animation-delay:0s;">🐚</div>
+    <div class="star-float" style="left:25%;top:60%;animation-delay:2s;">🐟</div>
+    <div class="star-float" style="left:70%;top:20%;animation-delay:4s;">⭐</div>
+    <div class="star-float" style="left:85%;top:50%;animation-delay:1s;">🐠</div>
+    <div class="star-float" style="left:50%;top:70%;animation-delay:3s;">💎</div>
+  </div>
+
+  <div class="zone-label">🌊 أعماق المعرفة — دروس النصف الثاني</div>
+  <div class="lessons-grid">
+    <div class="section-divider divider-ocean">📖 التنشئة الاجتماعية وعلماء التربية</div>
+
+    <button class="lesson-btn" onclick="openLesson(7)">
+      <div class="ocean-card unlocked" id="card7">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🏛️</span>
+        <div class="card-num">درس 7</div>
+        <div class="card-title">الثقافة الاجتماعية والتنشئة</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(8)">
+      <div class="ocean-card unlocked" id="card8">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">👨‍👩‍👧‍👦</span>
+        <div class="card-num">درس 8</div>
+        <div class="card-title">حجم الأسرة وترتيب الميلاد</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(9)">
+      <div class="ocean-card unlocked" id="card9">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🔬</span>
+        <div class="card-num">درس 9</div>
+        <div class="card-title">علماء التربية ومبادئهم</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(10)">
+      <div class="ocean-card unlocked" id="card10">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🧠</span>
+        <div class="card-num">درس 10</div>
+        <div class="card-title">أنماط التعلم عند الأطفال</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(11)">
+      <div class="ocean-card unlocked" id="card11">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">🎯</span>
+        <div class="card-num">درس 11</div>
+        <div class="card-title">التغذية الراجعة والثواب والعقاب</div>
+      </div>
+    </button>
+
+    <button class="lesson-btn" onclick="openLesson(12)">
+      <div class="ocean-card unlocked" id="card12">
+        <div class="card-badge">✓</div>
+        <span class="card-icon">👑</span>
+        <div class="card-num">درس 12</div>
+        <div class="card-title">دور الوالدين ومناخ الأسرة الصحي</div>
+      </div>
+    </button>
+  </div>
+</div>
+
+<!-- ===== TREASURE / QUIZ ZONE ===== -->
+<div class="treasure-zone">
+  <div class="treasure-header">
+    <h2>🏆 تحدي الأبطال</h2>
+    <p>اختبر معلوماتك واربح النجوم ⭐</p>
+  </div>
+
+  <div class="score-display">
+    نقاطك: <span id="scoreCount">0</span> نقطة 🌟
+  </div>
+
+  <div class="quiz-tabs">
+    <button class="quiz-tab active" onclick="switchTab('tf')">✅ صح وغلط (25)</button>
+    <button class="quiz-tab" onclick="switchTab('mcq')">🔵 اختيار من متعدد (25)</button>
+    <button class="quiz-tab" onclick="switchTab('essay')">✍️ مقالي للمتفوقين (10)</button>
+  </div>
+
+  <div class="diff-legend">
+    <span class="diff-easy">● سهل</span>
+    <span class="diff-medium">● متوسط</span>
+    <span class="diff-hard">● صعب</span>
+    <span class="diff-vhard">● صعب جداً</span>
+  </div>
+
+  <div class="quiz-container">
+    <!-- TRUE/FALSE PANEL -->
+    <div id="panel-tf" class="quiz-panel active"></div>
+    <!-- MCQ PANEL -->
+    <div id="panel-mcq" class="quiz-panel"></div>
+    <!-- ESSAY PANEL -->
+    <div id="panel-essay" class="quiz-panel"></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  📚 التربية الأسرية - الفصل الثالث | صُمِّم للتعلم التفاعلي 🎓
+</div>
+
+<!-- FEEDBACK TOAST -->
+<div class="feedback-toast" id="feedbackToast"></div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modalContent">
+    <div class="modal-header" id="modalHeader">
+      <button class="close-btn" onclick="closeModalDirect()">✕</button>
+      <span class="modal-icon" id="modalIcon"></span>
+      <h2 id="modalTitle"></h2>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+// ===== STATE =====
+let completedLessons = new Set();
+let score = 0;
+let answeredQuestions = new Set();
+
+// ===== LESSON DATA =====
+const lessons = {
+  1: {
+    icon: '🤝', title: 'مهارات الأسرة في التكيف والدمج', ocean: false,
+    content: `
+      <div class="lesson-section">
+        <h3>🌟 الفكرة الرئيسية</h3>
+        <p>الأسرة هي <strong>الركيزة الأساسية</strong> في تربية الطفل ذي الاحتياجات الخاصة. قبل أي شيء، يجب على الأسرة أن <strong>تتقبل الإعاقة</strong> حتى تستطيع مساعدة الطفل.</p>
+      </div>
+      <div class="lesson-section">
+        <h3>🧩 أهم المهارات المطلوبة</h3>
+        <ul>
+          <li>🏠 مساعدة الطفل على <strong>التكيف داخل أسرته ومجتمعه</strong> — من خلال تقبل الإعاقة وتوفير جو أسري متوازن</li>
+          <li>🏫 مساعدة الطفل على <strong>الاندماج التعليمي والاجتماعي</strong> — إلحاقه بمدارس تناسب إعاقته + برامج المهارات الاجتماعية</li>
+          <li>🚫 <strong>عدم عزل الطفل</strong> عن المجتمع أو أصدقائه خوفاً من تعليقات الآخرين</li>
+          <li>👨‍⚕️ الاستعانة بالمتخصصين في العلاج النفسي والطبي والأكاديمي</li>
+        </ul>
+      </div>
+      <div class="info-box">
+        💡 <strong>نقطة مهمة:</strong> يجب على الأسرة أولاً تخطي عقبة "التقبل" قبل تقديم أي رعاية فعلية للطفل
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ الأسرة = المحور الأساسي لتربية الطفل</li>
+          <li>✅ التقبل أولاً ← ثم التعامل والرعاية</li>
+          <li>✅ الاندماج الاجتماعي حق للطفل</li>
+          <li>✅ عدم العزل = حماية حقيقية للطفل</li>
+          <li>✅ المتخصصون شركاء لا بدائل</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 ما أهم خطوة تتخذها الأسرة قبل التعامل مع الطفل؟ → <strong>تقبّل الإعاقة</strong></li>
+          <li>🔶 لماذا لا نعزل الطفل؟ → لأن ذلك يُضر بنموه الاجتماعي ويزيد الخوف</li>
+          <li>🔶 ما الهدف من إلحاق الطفل بالمدارس الخاصة؟ → التعليم + الاندماج + اكتساب المهارات الاجتماعية</li>
+        </ul>
+      </div>
+    `
+  },
+  2: {
+    icon: '💝', title: 'الدعم العاطفي والحماية المتوازنة', ocean: false,
+    content: `
+      <div class="lesson-section">
+        <h3>❤️ الدعم العاطفي للطفل</h3>
+        <ul>
+          <li>💕 محبة الطفل وإشعاره بالأمان والحماية</li>
+          <li>🏆 <strong>تثقيف الأسرة</strong> بأساليب التربية الداعمة</li>
+          <li>😊 تنمية ثقة الطفل بنفسه وإبداء السعادة بوجوده</li>
+          <li>👏 الثناء والتشجيع عند كل نجاح أو إنجاز</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>⚖️ الحماية المتوازنة (تجنب الطرفين!)</h3>
+        <div class="info-box">
+          <strong>❌ الإفراط في الحماية:</strong> يُشعر الطفل بالعجز ويُقلل من اعتزازه بنفسه
+        </div>
+        <div class="info-box">
+          <strong>❌ إهمال الطفل:</strong> يُشعره بعدم الأمان والقيمة
+        </div>
+        <div class="info-box" style="background:#e8f5e9">
+          <strong>✅ المطلوب:</strong> تشجيع الطفل على الاعتماد على نفسه واستثمار قدراته
+        </div>
+      </div>
+      <div class="lesson-section">
+        <h3>⚠️ تحذيرات هامة</h3>
+        <ul>
+          <li>🚫 لا تجعل الطفل <strong>محور العائلة الوحيد</strong> على حساب أخوته</li>
+          <li>🚫 لا تُحمّل الأخوة <strong>مسؤولية الطفل بشكل دائم</strong></li>
+          <li>🚫 لا تتحدث عن إعاقة الطفل <strong>أمامه</strong></li>
+          <li>🚫 لا تعقد مقارنات بينه وبين أخوته</li>
+          <li>✅ تحدث معه عن <strong>شخصيات ناجحة ذوي احتياجات</strong> (طه حسين، بيتهوفن)</li>
+        </ul>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ الدعم العاطفي = أمان + محبة + تشجيع</li>
+          <li>✅ الحماية الزائدة = مشكلة مثل الإهمال تماماً</li>
+          <li>✅ الأسرة تحفظ حقوق جميع أبنائها (بما فيهم الأشقاء)</li>
+          <li>✅ الثناء والتحفيز ينمي قدرات الطفل</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 ما خطورة الحماية الزائدة؟ → <strong>تُشعر الطفل بالعجز + تعيق نمو شخصيته</strong></li>
+          <li>🔶 كيف ننمي ثقة الطفل؟ → الثناء + التشجيع + إبراز قدراته</li>
+          <li>🔶 لماذا نذكر قصص ذوي الاحتياجات الناجحين؟ → لتحفيزه وتعزيز ثقته بنفسه</li>
+        </ul>
+      </div>
+    `
+  },
+  3: {
+    icon: '🎓', title: 'التعليم والتأهيل والاستقلالية', ocean: false,
+    content: `
+      <div class="lesson-section">
+        <h3>📚 اهتمام الأسرة بالتعليم والتأهيل</h3>
+        <ul>
+          <li>🔊 توفير <strong>الأجهزة المساعدة</strong> (سمعية وبصرية)</li>
+          <li>🎯 تدريب الطفل على <strong>العناية بالذات</strong> ومهارات الحياة اليومية</li>
+          <li>🧑‍⚕️ معرفة طبيعة الإعاقة وكيفية الحد من مشكلاتها</li>
+          <li>💊 فهم الأدوية ومضاعفاتها ومتى يُتصل بالطبيب</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🌱 تنمية الاستقلالية</h3>
+        <ul>
+          <li>🎮 تخصيص مكان للعب يحتوي على ألعابه المفضلة</li>
+          <li>💬 تشجيع الطفل على <strong>إبداء رأيه</strong> وتعزيز شخصيته المستقلة</li>
+          <li>🤝 السماح له بالخروج مع أصدقائه مع وجود شخص راشد يفهم إعاقته</li>
+          <li>📖 مناقشته عن يومه وأحداثه والإجابة على استفساراته</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🎯 التدخل المبكر — مهم جداً!</h3>
+        <div class="info-box">
+          <strong>كلما وجدت المساعدة مبكراً → كان أفضل للطفل</strong><br>
+          التدخل المبكر = تقييم القدرات التنموية + وضع برنامج فردي لتعزيز المهارات
+        </div>
+        <p>خدمات الدعم تشمل: أطباء متخصصون، علاج طبيعي، أخصائيو لغة وكلام، معالجون مهنيون</p>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ التدريب على مهارات الحياة اليومية أساسي</li>
+          <li>✅ التدخل المبكر = أفضل نتائج دائماً</li>
+          <li>✅ تشجيع الاستقلالية = نمو الشخصية</li>
+          <li>✅ عدم قبول السلوك الخاطئ يكون بالحديث الخاص لا أمام الآخرين</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 ما أهمية التدخل المبكر؟ → <strong>يساعد على تحقيق كامل إمكانات الطفل الأكاديمية والعاطفية والاجتماعية</strong></li>
+          <li>🔶 ماذا يتضمن برنامج التدخل المبكر؟ → تقييم القدرات + برنامج فردي + تشجيع النمو</li>
+          <li>🔶 كيف نتعامل مع السلوك الخاطئ أمام الآخرين؟ → <strong>لا توبيخ أمامهم + تصحيح بشكل خاص</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  4: {
+    icon: '🌊', title: 'مراحل تقبّل الأسرة لإعاقة الطفل', ocean: false,
+    content: `
+      <div class="lesson-section">
+        <h3>💫 لماذا هذه المراحل؟</h3>
+        <p>عندما تعلم الأسرة بإعاقة طفلها، تمر بمراحل نفسية <strong>طبيعية ومتوقعة</strong> قبل الوصول إلى التكيف.</p>
+      </div>
+      <div class="lesson-section">
+        <h3>🗺️ خريطة المراحل</h3>
+        <div class="info-box"><strong>1️⃣ مرحلة الصدمة</strong> — عند اكتشاف الإعاقة أو حدوثها</div>
+        <div class="info-box"><strong>2️⃣ مرحلة الإنكار</strong> — رد فعل دفاعي، تقليل درجة الإعاقة أو إنكارها — وسيلة للراحة النفسية</div>
+        <div class="info-box"><strong>3️⃣ مرحلة الحزن والأسى</strong> — على الطفل وعلى الحلم المكسور</div>
+        <div class="info-box"><strong>4️⃣ مرحلة الغضب وإلقاء اللوم</strong> — على الطبيب، المعلم، أو الآخرين</div>
+        <div class="info-box" style="background:#e8f5e9; border-color:#52B788">
+          <strong>5️⃣ مرحلة التكيف والتعايش</strong> ✅ — تقبل الطفل بإعاقته + الاعتراف بوجود الإعاقة
+        </div>
+      </div>
+      <div class="lesson-section">
+        <h3>🔑 ملاحظة مهمة</h3>
+        <p>جميع هذه المراحل <strong>طبيعية ومتوقعة</strong> وردود فعل بشرية! الهدف الوصول للتكيف الذي يتطلب:</p>
+        <ul>
+          <li>🤝 دعم الوالدين ومساندتهم</li>
+          <li>📚 ثقافة الحياة السوية</li>
+          <li>💪 الصبر والهدوء</li>
+        </ul>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ الصدمة → الإنكار → الحزن → الغضب → التكيف</li>
+          <li>✅ الإنكار = وسيلة للوقاية الذاتية والراحة النفسية</li>
+          <li>✅ الغضب = رد فعل طبيعي (وليس مرضاً)</li>
+          <li>✅ التكيف = الهدف النهائي</li>
+          <li>✅ الوالدان يحتاجان للدعم هم أيضاً!</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 رتّب مراحل التقبل: <strong>صدمة ← إنكار ← حزن ← غضب ← تكيف</strong></li>
+          <li>🔶 لماذا تلجأ الأسرة للإنكار؟ → <strong>وسيلة لتخفيف الألم والوقاية الذاتية</strong></li>
+          <li>🔶 ما المرحلة التي تُعبّر فيها الأسرة عن غضبها من الطبيب؟ → <strong>الغضب وإلقاء اللوم</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  5: {
+    icon: '🧑‍🤝‍🧑', title: 'دعم الأسر وصحة الوالدين', ocean: false,
+    content: `
+      <div class="lesson-section">
+        <h3>💡 الأسرة ذات الاحتياجات الخاصة</h3>
+        <p>الأسرة التي لديها طفل ذو احتياجات خاصة هي أيضاً <strong>أسرة ذات احتياجات خاصة</strong> — تحتاج للدعم المستمر!</p>
+      </div>
+      <div class="lesson-section">
+        <h3>🔑 عناصر الدعم للوالدين</h3>
+        <div class="info-box"><strong>🌡️ الدفء والود:</strong> الاهتمام بالاحتياجات العاطفية والجسدية للأطفال + الحساسية لمشاعرهم</div>
+        <div class="info-box"><strong>⚖️ الحزم:</strong> توقع السلوك المناسب حسب العمر + احترام الحدود الطبيعية</div>
+        <div class="info-box"><strong>🧘 رعاية الذات:</strong> الوالدان يجب أن يرعوا أنفسهم! الإرهاق المستمر → اكتئاب + أمراض جسدية</div>
+      </div>
+      <div class="lesson-section">
+        <h3>👫 تقسيم المسؤوليات بين الوالدين</h3>
+        <ul>
+          <li>📋 الاتفاق على توزيع الأدوار (أعمال منزلية، توفير مادي، خطة علاج، مواعيد جلسات)</li>
+          <li>💑 المحافظة على العلاقة الزوجية الرومانسية — الحصن الأساسي للأسرة</li>
+          <li>🤝 التعاون الفعال يُقلل الضغوط عن كلا الطرفين</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🎯 قناعة الوالدين بقدرات الطفل</h3>
+        <p>الأمل جميل لكن يجب إدراك القدرات الحقيقية للطفل والتعامل ضمن إطارها — تعليم + مهارات اجتماعية + استقلال مناسب لقدراته.</p>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ الأسرة تحتاج للدعم مثل الطفل تماماً</li>
+          <li>✅ رعاية الذات للوالدين = شرط أساسي للعطاء</li>
+          <li>✅ توزيع المسؤوليات = تقليل الضغط</li>
+          <li>✅ العلاقة الزوجية = حصن الأسرة</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 ما عواقب إهمال الوالدين لاحتياجاتهم؟ → <strong>إرهاق + يأس + اكتئاب + أمراض (قلب، سكر)</strong></li>
+          <li>🔶 ما أهمية الاتفاق بين الوالدين على توزيع الأدوار؟ → <strong>تقليل الضغوط + ضمان رعاية الطفل</strong></li>
+          <li>🔶 ما الفرق بين الدفء والحزم؟ → الدفء = الاهتمام العاطفي. الحزم = توقع سلوك مناسب للعمر</li>
+        </ul>
+      </div>
+    `
+  },
+  6: {
+    icon: '🌿', title: 'العوامل المؤثرة في التنشئة الاجتماعية', ocean: false,
+    content: `
+      <div class="lesson-section">
+        <h3>🔍 ما هي هذه العوامل؟</h3>
+        <p>عوامل تؤثر إيجاباً أو سلباً على نشأة الطفل وشخصيته — بمساعدة أو عرقلة عمل الأسرة.</p>
+      </div>
+      <div class="lesson-section">
+        <h3>📋 العوامل الرئيسية</h3>
+        <div class="info-box"><strong>💼 خروج المرأة للعمل:</strong> يؤثر على الوقت المخصص للطفل — المدينة أصعب من الريف في هذا الشأن</div>
+        <div class="info-box"><strong>🏠 شدة الأعمال المنزلية:</strong> تستنزف طاقة الأم وتقلل جودة تفاعلها مع أطفالها</div>
+        <div class="info-box"><strong>🏚️ سوء الأحوال السكنية:</strong> بيئة ضيقة ومزدحمة = توتر + أوامر ونواهي مستمرة = قلق الطفل</div>
+        <div class="info-box"><strong>🍽️ الفقر وسوء التغذية:</strong> يؤثر على الصحة الجسمية والنفسية والعقلية</div>
+        <div class="info-box"><strong>📚 عدم وعي الأمهات بالتربية:</strong> يوقع الوالدين في أخطاء تؤثر على الصحة النفسية للطفل</div>
+        <div class="info-box"><strong>🪞 طبيعة القدوة:</strong> الطفل يتأثر بما يراه أكثر مما يسمعه — الوالدان النموذج الأساسي</div>
+      </div>
+      <div class="lesson-section">
+        <h3>💬 قاعدة باندورا الذهبية</h3>
+        <div class="info-box" style="background:#f3e8ff; border-color:#7B2D8B">
+          <em>"أي شيء يمكن تعلمه مباشرة — من الممكن تعلمه بالنيابة عن طريق ملاحظة الآخرين"</em>
+          <br>— <strong>باندورا</strong>
+        </div>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ الطفل يتأثر بالفعل أكثر من الكلام</li>
+          <li>✅ البيئة المادية (المسكن، التغذية) تؤثر على التنشئة</li>
+          <li>✅ القدوة الحسنة ركيزة التنشئة الصحية</li>
+          <li>✅ غياب الأب له أثر سلبي كبير في السنوات الأولى</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 لماذا سوء المسكن يؤثر على التنشئة؟ → ضيق + نواهي مستمرة + تعرض لخبرات سيئة خارج البيت</li>
+          <li>🔶 ما خطورة غياب النموذج الأبوي؟ → الخمس سنوات الأولى = مرحلة البناء الأساسية للشخصية</li>
+          <li>🔶 من قال: "أي شيء يُتعلم مباشرة يمكن تعلمه بالملاحظة"؟ → <strong>باندورا</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  7: {
+    icon: '🏛️', title: 'الثقافة الاجتماعية والتنشئة', ocean: true,
+    content: `
+      <div class="lesson-section">
+        <h3>🌍 الثقافة الاجتماعية السائدة</h3>
+        <p>التنشئة الاجتماعية = عملية التعلم التي يكتسب فيها الأبناء العادات والتقاليد والقيم في مجتمعهم.</p>
+        <div class="info-box ocean-info"><strong>الأسرة</strong> هي أهم وسيط في هذه العملية — تعلم المهارات الأولية + تراقب وسائط التنشئة الأخرى</div>
+      </div>
+      <div class="lesson-section">
+        <h3>💡 مقترحات تفعيل الدور الثقافي</h3>
+        <ul>
+          <li>📚 إنشاء مكتبات نموذجية للأطفال بمواصفات تربوية</li>
+          <li>🕌 تعزيز الدور التربوي للمساجد وأماكن العبادة</li>
+          <li>📱 توظيف الإنترنت بشكل ثقافي تربوي تفاعلي</li>
+          <li>🏫 إعداد برامج ثقافية تربوية في أماكن العمل للآباء</li>
+          <li>📰 استحداث صحف ومجلات تربوية متخصصة</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>👩‍💼 خروج المرأة للعمل — تحليل متوازن</h3>
+        <div class="info-box ocean-info"><strong>الريف:</strong> أقل إشكالية — خروج غير منتظم + إمكانية اصطحاب الطفل + أسرة ممتدة تساعد</div>
+        <div class="info-box ocean-info"><strong>المدينة:</strong> أكثر تعقيداً — خروج منتظم يومي + مسكن صغير + عزلة عن الأقارب</div>
+        <div class="info-box ocean-info"><strong>المهم:</strong> ليس عدد ساعات التواجد بل <strong>جودة الوقت</strong> مع الطفل</div>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ المناخ الثقافي يختلف بين المجتمعات والمناطق</li>
+          <li>✅ جودة الوقت مع الطفل أهم من الكمية</li>
+          <li>✅ الأسرة الممتدة في الريف = ميزة تعويضية</li>
+          <li>✅ الأم العاملة يمكن تعويض غيابها بوقت نوعي مركّز</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 لماذا تقل حدة مشكلة عمل المرأة في الريف؟ → خروج غير منتظم + الأسرة الممتدة + بيئة آمنة للطفل</li>
+          <li>🔶 ما المعيار الحقيقي لتقييم دور الأم؟ → <strong>جودة الوقت مع الطفل لا كميته</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  8: {
+    icon: '👨‍👩‍👧‍👦', title: 'حجم الأسرة وترتيب الميلاد', ocean: true,
+    content: `
+      <div class="lesson-section">
+        <h3>📊 كيف يؤثر ترتيب الميلاد؟</h3>
+      </div>
+      <div class="lesson-section">
+        <h3>👶 الطفل الوحيد</h3>
+        <ul>
+          <li>⚠️ خطر الحماية الزائدة والدلال</li>
+          <li>⚠️ قلة الخبرة مع الآخرين → صعوبة التكيف</li>
+          <li>⚠️ اعتاد أن يكون محور الاهتمام → أنانية</li>
+          <li>✅ الحل: اصطحابه للنادي + اللعب مع الأطفال + تعليمه المشاركة</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🥇 الطفل الأول (البكر)</h3>
+        <ul>
+          <li>⭐ يُعلّم أخوته الأصغر → يُنمي ذكاءه</li>
+          <li>📈 توقعات الوالدين عالية → يدفعه للإنجاز</li>
+          <li>⚠️ أطفال تجارب! الوالدان يجربون معه الأساليب الجديدة</li>
+          <li>⚠️ يستخدم السيطرة والتهديد لحماية أخوته → أقل شعبية</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🥈 الطفل الأوسط</h3>
+        <ul>
+          <li>🤝 يتأقلم بسهولة مع الظروف الجديدة</li>
+          <li>😊 مرح وأكثر جرأة</li>
+          <li>⚠️ قد يشعر أنه محبوس في الوسط ومنافسة مع الأكبر والأصغر</li>
+          <li>⚠️ مستوى IQ أقل من الأول لكن أعلى من الأصغر</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🥉 الطفل الأصغر</h3>
+        <ul>
+          <li>🌟 يتمتع بالبهجة والمرح</li>
+          <li>💕 يلقى رعاية من أخوته الأكبر + الوالدين أكثر راحة</li>
+          <li>⚠️ خطر الدلال المفرط → أقل استقلالية ونضجاً</li>
+          <li>⚠️ يلجأ للغضب والشجار للحصول على الاهتمام</li>
+        </ul>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ ترتيب الميلاد يحدد سمات الشخصية جزئياً فقط</li>
+          <li>✅ وعي الوالدين هو المحك الحقيقي لا الترتيب</li>
+          <li>✅ معاملة عادلة بين جميع الأبناء = حق وواجب</li>
+          <li>✅ جنس الطفل + الفجوة العمرية تؤثران على الترتيب</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 لماذا الطفل الأول "أطفال تجارب"؟ → الوالدان يطبقون عليه أساليب التربية الجديدة لأول مرة</li>
+          <li>🔶 ما ميزة الطفل الأوسط؟ → <strong>يتأقلم بسهولة + مرح + جريء</strong></li>
+          <li>🔶 ما خطورة دلال الطفل الأصغر؟ → <strong>أقل استقلالية + أقل نضجاً</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  9: {
+    icon: '🔬', title: 'علماء التربية ومبادئهم', ocean: true,
+    content: `
+      <div class="lesson-section">
+        <h3>🏛️ أفلاطون وأرسطو</h3>
+        <div class="info-box ocean-info"><strong>أفلاطون:</strong> الهدف = إنتاج المواطن الصالح خدمةً للمجتمع — صلاح الفرد بمعرفة الخير</div>
+        <div class="info-box ocean-info"><strong>أرسطو:</strong> الهدف = أن يعمل الفرد ما هو نافع ونبيل → يصل للسعادة</div>
+      </div>
+      <div class="lesson-section">
+        <h3>📜 جون لوك (الإنجليزي)</h3>
+        <ul>
+          <li>🎯 أهداف التربية الثلاثة: <strong>جسمية + عقلية + خلقية</strong></li>
+          <li>👦 أكد على احترام الفروق الفردية</li>
+          <li>⏰ أهمية السنوات الأولى في تشكيل الشخصية</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🌿 جان جاك روسو — المذهب الطبيعي</h3>
+        <ul>
+          <li>🌱 <strong>"الإنسان يولد طيباً وفساد المجتمع يفسده"</strong></li>
+          <li>🔑 <strong>التربية السلبية:</strong> لا تعلم الطفل ما لا يطلبه</li>
+          <li>🆓 الحرية الكاملة + الطبيعة هي المعلم الحقيقي</li>
+          <li>👶 الطفل هو محور التربية (ميوله + حاجاته + مصالحه)</li>
+          <li>💪 الطفل يتعلم من الخبرة لا من الدروس الكلامية</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>🏫 بستالوتزي وفروبل</h3>
+        <div class="info-box ocean-info"><strong>بستالوتزي:</strong> الوعي الذاتي أفضل طريقة للتعلم + "أتيحوا للأطفال فرصة اكتشاف أنفسهم"</div>
+        <div class="info-box ocean-info"><strong>فروبل:</strong> النشاط الذاتي التلقائي + اللعب أساس التعلم + أول من أسس رياض الأطفال</div>
+      </div>
+      <div class="lesson-section">
+        <h3>🔭 ديوي ومنتسوري وبياجيه</h3>
+        <div class="info-box ocean-info"><strong>جون ديوي:</strong> "التربية هي الحياة وليست إعداداً للحياة" + الخبرة أساس التربية</div>
+        <div class="info-box ocean-info"><strong>منتسوري:</strong> التعلم الذاتي (Auto-Education) + تربية الحواس + الطفل يتعلم بدون تدخل المربية</div>
+        <div class="info-box ocean-info"><strong>بياجيه:</strong> نظرية النمو المعرفي — طبّق دراسة طولية على أطفاله الثلاثة</div>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ روسو = المذهب الطبيعي = التربية السلبية</li>
+          <li>✅ ديوي = التربية هي الحياة</li>
+          <li>✅ منتسوري = التعلم الذاتي</li>
+          <li>✅ فروبل = اللعب أساس التعلم</li>
+          <li>✅ بياجيه = النمو المعرفي</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 من قال "التربية هي الحياة"؟ → <strong>جون ديوي</strong></li>
+          <li>🔶 من مؤسس المذهب الطبيعي؟ → <strong>جان جاك روسو</strong></li>
+          <li>🔶 ما التربية السلبية عند روسو؟ → <strong>لا تعلم الطفل ما لا يطلبه + اتركه للطبيعة</strong></li>
+          <li>🔶 ما أسلوب التعلم عند منتسوري؟ → <strong>Auto-Education (التعلم الذاتي)</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  10: {
+    icon: '🧠', title: 'أنماط التعلم عند الأطفال', ocean: true,
+    content: `
+      <div class="lesson-section">
+        <h3>🎯 ما هو نمط التعلم؟</h3>
+        <p>الأسلوب الفردي الذي يُفضّله الطفل لأداء المهمة التعليمية — جزء من الفروق الفردية.</p>
+        <div class="info-box ocean-info">⚠️ لا يوجد نمط أفضل من الآخر — فقط اعرف نمط طفلك!</div>
+      </div>
+      <div class="lesson-section">
+        <h3>📋 الأنماط السبعة</h3>
+        <div class="info-box ocean-info"><strong>1️⃣ اللغوي (Verbal):</strong> يحب الكتابة والقراءة والخطابة — مثاله: الشعراء والمحامون</div>
+        <div class="info-box ocean-info"><strong>2️⃣ المنطقي (Logical):</strong> يحب الأرقام والأنماط والتفكير العلمي — مثاله: العلماء والمهندسون</div>
+        <div class="info-box ocean-info"><strong>3️⃣ الموسيقي (Musical):</strong> يتعلم أفضل مع الإيقاع والألحان — يتذكر المعلومات على شكل أغاني</div>
+        <div class="info-box ocean-info"><strong>4️⃣ الجسماني (Kinesthetic):</strong> يتعلم بالحركة والمس — يجد صعوبة في الجلوس طويلاً</div>
+        <div class="info-box ocean-info"><strong>5️⃣ البصري (Visual):</strong> يتعلم من خلال الصور والألوان والأشكال — يتخيل المعلومات بصرياً</div>
+        <div class="info-box ocean-info"><strong>6️⃣ الذاتي (Intrapersonal):</strong> يفهم نفسه جيداً — يفضل التفكير الفردي والتأمل</div>
+        <div class="info-box ocean-info"><strong>7️⃣ الاجتماعي (Interpersonal):</strong> يتعلم في المجموعات — يقود ويتواصل بسهولة</div>
+      </div>
+      <div class="lesson-section">
+        <h3>👂 المتعلمون السمعيون vs 👁️ البصريون vs 🤸 الحركيون</h3>
+        <ul>
+          <li>👂 <strong>السمعيون:</strong> يحلون المشكلات بالحوار + يتذكرون ما يقولونه بصوت مسموع</li>
+          <li>👁️ <strong>البصريون:</strong> يتعرفون الأشياء برؤيتها + يستمتعون بالتزيين والألوان</li>
+          <li>🤸 <strong>الحركيون:</strong> يتعلمون بالعمل + يجدون صعوبة في الجلوس بهدوء</li>
+        </ul>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ سبعة أنماط للتعلم</li>
+          <li>✅ معرفة نمط الطفل = مفتاح التعليم الفعال</li>
+          <li>✅ لا نمط أفضل من غيره — الكل قابل للتعلم</li>
+          <li>✅ أنماط التعلم ≈ القدرات المتعددة (نفس الفكرة)</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 كم عدد أنماط التعلم؟ → <strong>7 أنماط</strong></li>
+          <li>🔶 ما صعوبة المتعلم الحركي؟ → <strong>يجد صعوبة في الجلوس بهدوء طويلاً</strong></li>
+          <li>🔶 ما مميز المتعلم الاجتماعي؟ → <strong>يفهم الآخرين ويقودهم ويتواصل بسهولة</strong></li>
+        </ul>
+      </div>
+    `
+  },
+  11: {
+    icon: '🎯', title: 'التغذية الراجعة والثواب والعقاب', ocean: true,
+    content: `
+      <div class="lesson-section">
+        <h3>🔄 ما هي التغذية الراجعة؟</h3>
+        <p>معلومات حول الأداء الحالي تؤثر على الأداء اللاحق — استجابات + تعليقات + تصويبات.</p>
+        <div class="info-box ocean-info">🎯 التغذية الراجعة = جوهر عمليات القياس والتقييم في التعليم البناء</div>
+      </div>
+      <div class="lesson-section">
+        <h3>⚡ قواعد التغذية الراجعة الفعّالة</h3>
+        <ul>
+          <li>🎯 <strong>ننقد السلوك لا الذات:</strong> "ما فعلته خطأ" وليس "أنت خطأ"</li>
+          <li>✅ <strong>السلوك قابل للتغيير</strong> — لذا نركز عليه</li>
+          <li>👍 ربط التغذية بالثناء عند التصحيح يثبّت السلوك الجيد</li>
+          <li>🤝 أمثلة: ابتسامة — هز الرأس — علامات الاستحسان</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>💡 أساليب تعليم الطفل</h3>
+        <div class="info-box ocean-info"><strong>1️⃣ النموذج:</strong> افعل أنت ما تريد أن يتعلمه طفلك — القدوة أسرع وسيلة</div>
+        <div class="info-box ocean-info"><strong>2️⃣ تحليل المهام:</strong> قسّم الهدف الكبير لخطوات صغيرة — علّم خطوة واحدة كل مرة</div>
+        <div class="info-box ocean-info"><strong>3️⃣ زيادة القدرة العملية:</strong> ابدأ سهلاً ثم تدرّج — قلّل المساعدة تدريجياً</div>
+        <div class="info-box ocean-info"><strong>4️⃣ الاهتمام والانتباه:</strong> الطفل يحتاج الاهتمام — امدحه عند كل إنجاز</div>
+        <div class="info-box ocean-info"><strong>5️⃣ حق الاختيار:</strong> خيّر الطفل → يبني ثقته بنفسه وقدرته على اتخاذ القرار</div>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ ننقد السلوك لا الطفل نفسه</li>
+          <li>✅ التغذية الراجعة + الثناء = تثبيت السلوك</li>
+          <li>✅ تحليل المهام يجعل الأهداف الكبيرة ممكنة</li>
+          <li>✅ الاختيار ينمي استقلالية الطفل وثقته</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 لماذا ننقد السلوك لا الطفل؟ → لأن السلوك قابل للتغيير + لا نريد إشعاره بالغباء</li>
+          <li>🔶 ما تحليل المهام؟ → <strong>تجزئة الهدف الكبير لخطوات صغيرة يتعلمها الطفل تدريجياً</strong></li>
+          <li>🔶 لماذا نعطي الطفل حق الاختيار؟ → لبناء ثقته بنفسه وقدرته على التفكير واتخاذ القرار</li>
+        </ul>
+      </div>
+    `
+  },
+  12: {
+    icon: '👑', title: 'دور الوالدين ومناخ الأسرة الصحي', ocean: true,
+    content: `
+      <div class="lesson-section">
+        <h3>🌡️ كيف توفر الأسرة مناخاً صحياً؟</h3>
+        <ul>
+          <li>😊 <strong>الابتسامة للطفل</strong> لها أثر كبير على صحته النفسية</li>
+          <li>🔍 تتيح للطفل فرصة الاستكشاف الآمن (رفع الأشياء الخطرة)</li>
+          <li>💬 التحدث معه بلغة يفهمها + إضافة كلمات جديدة</li>
+          <li>🤝 تمنحه فرصة التعاون والمشاركة في أدوار مناسبة</li>
+          <li>⚖️ أسلوب الضبط: لا تشدد ولا تساهل</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>👨‍👩‍👧 ديناميكية العلاقات الأسرية</h3>
+        <div class="info-box ocean-info"><strong>علاقة زوجية صحية:</strong> انسجام + حب + تعاون → شخصية إيجابية للطفل + اعتزاز بالذات</div>
+        <div class="info-box ocean-info"><strong>خلافات زوجية:</strong> شعور بعدم الأمان → شخصية سلبية + سلوك متناقض</div>
+        <div class="info-box ocean-info"><strong>المستوى الاقتصادي:</strong> الطبقة العليا = دفء وقبول. الطبقة الدنيا = ميل للعنف والعقاب</div>
+      </div>
+      <div class="lesson-section">
+        <h3>🎭 المستوى التعليمي والثقافي للأسرة</h3>
+        <ul>
+          <li>📈 ارتفاع المستوى الثقافي = أبناء أكثر ثقافة وعلماً</li>
+          <li>🔬 الثقافة العلمية = من الدراسة والشهادات</li>
+          <li>🌍 الثقافة العامة = من القراءة والاهتمام ومتابعة العالم</li>
+          <li>✅ الأسرة تستطيع رفع مستواها الثقافي بالإرادة والمتابعة</li>
+        </ul>
+      </div>
+      <div class="lesson-section">
+        <h3>⚤ نوع الطفل وأثره على التنشئة</h3>
+        <div class="info-box ocean-info">مجتمعات عربية = مجتمع ذكوري → قيود على البنات في الحركة والتصرف</div>
+        <p style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-top:8px;">⚠️ ضعف إرادة البنت → ستؤثر سلباً على تربيتها لأبنائها في المستقبل</p>
+      </div>
+      <div class="key-points">
+        <h4>⭐ النقاط الجوهرية</h4>
+        <ul>
+          <li>✅ التوافق بين الوالدين = شرط التنشئة السوية</li>
+          <li>✅ المستوى الثقافي يؤثر مباشرة على الأبناء</li>
+          <li>✅ الأسرة قادرة على رفع مستواها الثقافي</li>
+          <li>✅ التمييز بين الجنسين يضر بالمجتمع كله</li>
+        </ul>
+      </div>
+      <div class="exam-tips">
+        <h4>📝 تركات الامتحان 🔥</h4>
+        <ul>
+          <li>🔶 كيف تؤثر الخلافات الزوجية على الطفل؟ → شعور بعدم الأمان + شخصية سلبية + سلوك متناقض</li>
+          <li>🔶 الفرق بين الثقافة العلمية والعامة؟ → علمية = من الدراسة. عامة = من القراءة والحياة</li>
+          <li>🔶 كيف تؤثر أسلوب معاملة الطبقة العليا لأطفالها؟ → <strong>دفء وقبول وأقل تدخلاً</strong></li>
+        </ul>
+      </div>
+    `
+  }
+};
+
+// ===== TRUE/FALSE QUESTIONS =====
+const tfQuestions = [
+  // EASY (1-8)
+  { q: "تلعب الأسرة دوراً أساسياً ومحورياً في تربية أطفالها ذوي الاحتياجات الخاصة.", correct: true, diff: "easy" },
+  { q: "يجب على الأسرة تخطي عقبة التقبل قبل تقديم أي رعاية لطفلها.", correct: true, diff: "easy" },
+  { q: "من الأفضل عزل الطفل ذوي الاحتياجات الخاصة عن المجتمع لحمايته من تعليقات الآخرين.", correct: false, diff: "easy" },
+  { q: "تمر الأسرة بمراحل نفسية طبيعية عند اكتشاف إعاقة طفلها.", correct: true, diff: "easy" },
+  { q: "الدفء والود يعنيان فقط تقديم الطعام والملبس للطفل.", correct: false, diff: "easy" },
+  { q: "يجب تشجيع الطفل ذي الاحتياجات الخاصة على الاعتماد على نفسه.", correct: true, diff: "easy" },
+  { q: "التدخل المبكر خطوة مهمة في مساعدة الطفل على تحقيق كامل إمكاناته.", correct: true, diff: "easy" },
+  { q: "جان جاك روسو هو مؤسس المذهب الطبيعي في التربية.", correct: true, diff: "easy" },
+  // MEDIUM (9-16)
+  { q: "مرحلة الإنكار عند الأسرة هي مرحلة مرضية تحتاج علاجاً فورياً.", correct: false, diff: "medium" },
+  { q: "الحماية الزائدة للطفل ذي الاحتياجات الخاصة تُشعره بالعجز وتعيق نمو شخصيته.", correct: true, diff: "medium" },
+  { q: "يكفي الحب وحده لتنشئة الأطفال تنشئة سليمة.", correct: false, diff: "medium" },
+  { q: "الطفل يتأثر بما يراه من أفعال أكثر مما يسمعه من كلام.", correct: true, diff: "medium" },
+  { q: "قال باندورا: أي شيء يمكن تعلمه مباشرة يمكن تعلمه بالنيابة عن طريق ملاحظة الآخرين.", correct: true, diff: "medium" },
+  { q: "جون ديوي يرى أن التربية هي إعداد للحياة المستقبلية فقط.", correct: false, diff: "medium" },
+  { q: "منتسوري أول امرأة تحصل على درجة في الطب في إيطاليا.", correct: true, diff: "medium" },
+  { q: "الأسرة التي لها طفل ذو احتياجات خاصة هي أيضاً أسرة ذات احتياجات خاصة.", correct: true, diff: "medium" },
+  // HARD (17-22)
+  { q: "يُعد الطفل الأوسط عادةً أعلى مستوى في IQ من الطفل الأول.", correct: false, diff: "hard" },
+  { q: "إهمال الوالدين لاحتياجاتهم الخاصة قد يؤدي إلى الاكتئاب وأمراض القلب والسكر.", correct: true, diff: "hard" },
+  { q: "التربية السلبية عند روسو تعني إهمال الطفل وعدم الاهتمام به.", correct: false, diff: "hard" },
+  { q: "بياجيه طبّق دراسته الطولية على أطفاله الثلاثة لتطوير نظرية النمو المعرفي.", correct: true, diff: "hard" },
+  { q: "أسلوب التعلم الذاتي (Auto-Education) ابتكرته فروبل.", correct: false, diff: "hard" },
+  { q: "الطبقة الاجتماعية الدنيا تميل إلى استخدام العقاب الشديد مع الأطفال حديثي الولادة.", correct: true, diff: "hard" },
+  // VERY HARD (23-25)
+  { q: "يرى روسو أنه يجب تعليم الطفل مفردات لغوية كثيرة حتى يستطيع التعبير عن نفسه.", correct: false, diff: "vhard" },
+  { q: "فروبل أسّس مدرسته في فرانكفورت وطبّق فيها آراء بستالوتزي، وأمضى سنوات في معهد إيفردون.", correct: true, diff: "vhard" },
+  { q: "المستوى الاقتصادي الاجتماعي للأسرة الدنيا يميل إلى التساهل مع الأطفال الصغار تحت سن خمس سنوات.", correct: false, diff: "vhard" },
+];
+
+// ===== MCQ QUESTIONS =====
+const mcqQuestions = [
+  // EASY (1-8)
+  { q: "ما أول خطوة يجب على الأسرة اتخاذها قبل التعامل مع طفلها ذي الاحتياجات الخاصة؟", opts: ["توفير الأدوات العلاجية", "تقبّل الإعاقة", "زيارة المتخصصين", "البحث عن مدارس خاصة"], correct: 1, diff: "easy" },
+  { q: "ما المرحلة الأولى التي تمر بها الأسرة عند اكتشاف إعاقة طفلها؟", opts: ["الغضب", "الإنكار", "الصدمة", "الحزن"], correct: 2, diff: "easy" },
+  { q: "قال 'التربية هي الحياة وليست إعداداً للحياة':", opts: ["روسو", "بياجيه", "جون ديوي", "فروبل"], correct: 2, diff: "easy" },
+  { q: "أسلوب التعلم الذاتي (Auto-Education) ابتكرته:", opts: ["فروبل", "ماريا منتسوري", "بستالوتزي", "روسو"], correct: 1, diff: "easy" },
+  { q: "من مؤسس المذهب الطبيعي في التربية؟", opts: ["أرسطو", "جون لوك", "جان جاك روسو", "أفلاطون"], correct: 2, diff: "easy" },
+  { q: "ما عدد أنماط التعلم عند الأطفال حسب النظرية المذكورة؟", opts: ["5", "6", "7", "8"], correct: 2, diff: "easy" },
+  { q: "من يتعلم عن طريق الحركة والمس ويجد صعوبة في الجلوس بهدوء؟", opts: ["المتعلم البصري", "المتعلم السمعي", "المتعلم الحركي", "المتعلم اللغوي"], correct: 2, diff: "easy" },
+  { q: "ما المرحلة الأخيرة في تقبل الأسرة لإعاقة الطفل؟", opts: ["الصدمة", "الغضب", "الحزن", "التكيف والتعايش"], correct: 3, diff: "easy" },
+  // MEDIUM (9-17)
+  { q: "من يرى أن الغرض من التربية هو إنتاج المواطن الصالح خدمةً للمجتمع؟", opts: ["أرسطو", "أفلاطون", "روسو", "ديوي"], correct: 1, diff: "medium" },
+  { q: "ما أثر الحماية الزائدة على الطفل ذي الاحتياجات الخاصة؟", opts: ["تنمي قدراته", "تُشعره بالعجز وتعيق نمو شخصيته", "تحسن علاقاته الاجتماعية", "تزيد ثقته بنفسه"], correct: 1, diff: "medium" },
+  { q: "ما قاعدة التغذية الراجعة الأساسية في التعامل مع سلوك الطفل الخاطئ؟", opts: ["نعاقب الطفل أمام الآخرين", "ننقد ذات الطفل", "ننقد السلوك لا الطفل نفسه", "نتجاهل السلوك"], correct: 2, diff: "medium" },
+  { q: "ما الميزة الرئيسية للطفل الأوسط؟", opts: ["أعلى IQ بين الأخوة", "يتأقلم بسهولة مع الظروف الجديدة", "أكثر استقلالية", "أعلى نضجاً"], correct: 1, diff: "medium" },
+  { q: "من أكد على أهمية الوعي الذاتي كطريقة للتعلم وقال: أتيحوا للأطفال فرصة اكتشاف أنفسهم؟", opts: ["فروبل", "منتسوري", "بستالوتزي", "بياجيه"], correct: 2, diff: "medium" },
+  { q: "ما تأثير إهمال الوالدين لاحتياجاتهم على صحتهم؟", opts: ["يزيد طاقتهم", "يؤدي للإرهاق والاكتئاب وأمراض جسدية", "لا يؤثر عليهم", "يجعلهم أكثر صبراً"], correct: 1, diff: "medium" },
+  { q: "كلما ارتفع المستوى الثقافي للأسرة:", opts: ["قل الوقت مع الأبناء", "ارتفع مستوى الأبناء الثقافي والعلمي", "ازدادت القسوة في التربية", "قلت الثقة بالأسرة"], correct: 1, diff: "medium" },
+  { q: "التنشئة الاجتماعية بين الجنسين ترتبط بـ:", opts: ["مستوى دخل الأسرة فقط", "القيم العرقية والثقافية والدينية للمجتمع", "ترتيب ميلاد الطفل", "نوع المسكن"], correct: 1, diff: "medium" },
+  // HARD (18-22)
+  { q: "ما المقصود بـ 'النشاط الذاتي' (Self-Activity) عند فروبل؟", opts: ["اللعب الإجباري", "النشاط الذي تسيطر عليه دوافع الفرد النابعة من ميوله الخاصة", "التعلم بالتوجيه المباشر", "النشاط الجماعي المنظم"], correct: 1, diff: "hard" },
+  { q: "ما أهمية مرحلة ما قبل المدرسة حسب الكتاب؟", opts: ["مرحلة للراحة فقط", "مرحلة مثالية لتحقيق النمو بأقصى سرعة لطاقات الطفل", "مرحلة أقل أهمية من المدرسة", "مرحلة للتعلم النظري فقط"], correct: 1, diff: "hard" },
+  { q: "ما نتيجة الخلافات الأسرية على شخصية الطفل؟", opts: ["تنمي استقلاليته", "تُشكل الذات الإيجابية", "تنقل الشعور بعدم الأمان وتُشكل الذات السلبية", "تحسن قدراته الأكاديمية"], correct: 2, diff: "hard" },
+  { q: "ما أهداف التربية الثلاثة عند جون لوك؟", opts: ["جسمية وعقلية واجتماعية", "جسمية وعقلية وخلقية", "عقلية وروحية واجتماعية", "خلقية وجسمية وانفعالية"], correct: 1, diff: "hard" },
+  { q: "ما الفرق بين الثقافة العلمية والثقافة العامة؟", opts: ["لا فرق بينهما", "العلمية من الدراسة والشهادات، والعامة من القراءة والاهتمام بالحياة", "العلمية أقل أهمية", "العامة فقط من الجامعة"], correct: 1, diff: "hard" },
+  // VERY HARD (23-25)
+  { q: "ما موقف روسو من تعلم الطفل المفردات اللغوية الكثيرة؟", opts: ["يشجع عليها بشدة", "يرفضها لأنها تعلمه النطق أكثر من التفكير", "لا رأي له فيها", "يعتبرها الأساس في التربية"], correct: 1, diff: "vhard" },
+  { q: "حسب الكتاب، لماذا يلجأ أبناء الطبقة الفقيرة إلى التساهل مع الأطفال الأكبر سناً؟", opts: ["لأنهم يؤمنون بالحرية", "لأنهم يتوقعون من الأبناء الاعتماد على أنفسهم اقتصادياً", "لأنهم يقلدون الطبقة الوسطى", "لأن لديهم وقتاً أكثر"], correct: 1, diff: "vhard" },
+  { q: "ما المشروع البريطاني الذي ظهر في الخمسينات لمساعدة أطفال الأسر ذات الخلفيات الاقتصادية الفقيرة؟", opts: ["Montessori Plan", "Froebel Institute", "Head Start Project", "Dewey Program"], correct: 2, diff: "vhard" },
+];
+
+// ===== ESSAY QUESTIONS =====
+const essayQuestions = [
+  {
+    q: "اشرح المراحل النفسية التي تمر بها الأسرة عند اكتشاف إعاقة طفلها، مع توضيح أهمية كل مرحلة.",
+    answer: `المراحل الخمس هي:\n
+1️⃣ الصدمة: رد فعل أولي فور اكتشاف الإعاقة، طبيعية تماماً.\n
+2️⃣ الإنكار: رد فعل دفاعي يقلل فيه الوالدان من درجة الإعاقة — وسيلة نفسية للتخفيف من الألم وليست مرضاً.\n
+3️⃣ الحزن والأسى: البكاء على الحلم المكسور — مرحلة طبيعية ومهمة لتفريغ المشاعر.\n
+4️⃣ الغضب وإلقاء اللوم: على الطبيب أو المعلم أو حتى الله — ردود فعل بشرية طبيعية.\n
+5️⃣ التكيف والتعايش: القبول الفعلي بالطفل وإعاقته + البدء في تقديم الرعاية الحقيقية.\n
+الأهمية: فهم هذه المراحل يساعد المتخصصين على تقديم الدعم المناسب في كل مرحلة.`
+  },
+  {
+    q: "قارن بين أساليب تربية أطفال كل من الطبقة الاجتماعية العليا والدنيا، مع ذكر أسباب الاختلاف.",
+    answer: `الطبقة العليا:\n
+• أسلوب دافئ قائم على القبول والتفاهم\n
+• أقل تدخلاً في شؤون أطفالهم الصغار\n
+• تتيح للأطفال فرص أكبر للتعلم والاستكشاف\n
+\nالطبقة الدنيا:\n
+• تميل للعنف والعقاب الشديد خاصة في السنوات الأولى\n
+• تتوقع الاعتماد على النفس مبكراً\n
+• تتساهل مع الأطفال الأكبر لتوقعها استقلالهم اقتصادياً\n
+\nأسباب الاختلاف: الضغط المادي، مستوى التعليم والثقافة، طبيعة العمل المرهق.`
+  },
+  {
+    q: "اشرح مبادئ جان جاك روسو في التربية الطبيعية موضحاً أهمية كل مبدأ.",
+    answer: `المبادئ الرئيسية:\n
+1. براءة الطفل: الإنسان يولد طيباً والمجتمع يفسده → ندعو للحماية من الفساد الاجتماعي.\n
+2. التربية السلبية: لا نعلم الطفل ما لا يطلبه → نحترم حريته وفضوله الطبيعي.\n
+3. مبدأ الحرية: نخلق مآزق للطفل ونتركه يجد المخرج بنفسه → التعلم الذاتي الراسخ.\n
+4. الطبيعة معلم: الخبرة والملاحظة أفضل من الدروس الكلامية.\n
+5. الطفل محور التربية: ميوله واحتياجاته وليس طموحات الكبار.\n
+أهمية هذه المبادئ: ثورة في التربية أنقلت التركيز من الكبار إلى الطفل نفسه.`
+  },
+  {
+    q: "وضّح كيف يؤثر ترتيب الميلاد على شخصية الطفل، مع ذكر مزايا وعيوب كل ترتيب.",
+    answer: `الطفل الأول (البكر):\n
++ يُعلّم أخوته → يُنمي ذكاءه، متألق ومتفوق\n
+- أطفال تجارب للوالدين، يُعاقَب بشدة، يستخدم التسلط\n
+\nالطفل الأوسط:\n
++ يتأقلم بسهولة، مرح، أكثر جرأة\n
+- يشعر بالحصار بين الأكبر والأصغر، IQ أقل نسبياً\n
+\nالطفل الأصغر:\n
++ يلقى رعاية من الجميع، واثق بنفسه، مرح\n
+- خطر الدلال المفرط، أقل استقلالية ونضجاً\n
+\nملاحظة: ترتيب الميلاد عامل واحد فقط — وعي الوالدين هو المحك الأساسي.`
+  },
+  {
+    q: "اشرح مفهوم أنماط التعلم السبعة موضحاً كيف يساعد ذلك الوالدين في تربية أطفالهم.",
+    answer: `الأنماط السبعة:\n
+1. اللغوي: يتعلم بالكلام والكتابة\n
+2. المنطقي: يتعلم بالأرقام والمنطق\n
+3. الموسيقي: يتعلم بالإيقاع والألحان\n
+4. الجسماني: يتعلم بالحركة والمس\n
+5. البصري: يتعلم بالصور والألوان\n
+6. الذاتي: يتعلم بالتأمل والتفكير المنفرد\n
+7. الاجتماعي: يتعلم في المجموعات\n
+\nأهمية ذلك للوالدين:\n
+• فهم سبب صعوبات التعلم دون إصدار أحكام سلبية\n
+• اختيار الأسلوب المناسب لكل طفل\n
+• تقليل الضغط والعقاب غير المبرر\n
+• تعزيز ثقة الطفل بنفسه من خلال نمطه المفضل`
+  },
+  {
+    q: "ما أهمية المناخ الأسري الصحي في تنشئة الطفل؟ وكيف يمكن للأسرة توفيره؟",
+    answer: `أهمية المناخ الصحي:\n
+• يوفر الأمان النفسي اللازم للنمو\n
+• ينمي الشخصية الإيجابية المتوازنة\n
+• يطور المهارات الاجتماعية واللغوية\n
+• يعزز الاعتزاز بالذات والثقة\n
+\nطرق توفيره:\n
+• الابتسام للطفل والتناغم معه منذ الولادة\n
+• إتاحة الاستكشاف الآمن (رفع الأشياء الخطرة)\n
+• الحديث معه وزيادة مفرداته اللغوية\n
+• التوافق بين الوالدين على أساليب التربية\n
+• الضبط المتوازن (لا تشدد ولا تساهل)\n
+• إشراكه في أدوار مناسبة لعمره داخل الأسرة`
+  },
+  {
+    q: "وضّح دور القدوة في عملية التنشئة الاجتماعية مستنداً لقاعدة باندورا.",
+    answer: `قاعدة باندورا:\n
+"أي شيء يمكن تعلمه مباشرة من الممكن تعلمه بالنيابة عن طريق ملاحظة الآخرين"\n
+\nدلالتها العملية:\n
+• الطفل يتأثر بما يراه أكثر مما يسمعه\n
+• مراحل التأثر: ملاحظة → تقليد → توحد مع الشخصية\n
+• التناقض بين القول والفعل عند الوالدين يُربك الطفل\n
+\nمثال: الأب يطلب النظافة وهو مهمل → الطفل يتبع السلوك المرئي\n
+\nتطبيق عملي:\n
+• الوالدان مسؤولان عن سلوكياتهم الشخصية أولاً\n
+• غياب الأب أو الأم له أثر على عملية التوحد النموذجي\n
+• القدوة الحسنة + أساليب التنشئة الإيجابية = شخصية متوازنة`
+  },
+  {
+    q: "اشرح مفهوم التدخل المبكر وأهميته في رعاية الطفل ذي الاحتياجات الخاصة.",
+    answer: `تعريف التدخل المبكر:\n
+هو العملية التي يتم فيها تقييم القدرات التنموية للطفل الصغير ووضع برنامج فردي لتعزيز مهاراته.\n
+\nأهميته:\n
+• يساعد الطفل على تحقيق كامل إمكاناته الأكاديمية والعاطفية والاجتماعية\n
+• كلما كان أبكر → كانت النتائج أفضل\n
+• يتضمن تقييم القدرات + برنامج فردي + متابعة مستمرة\n
+\nالفريق المطلوب:\n
+• أطباء متخصصون في ذوي الاحتياجات\n
+• أخصائيو علاج طبيعي\n
+• أخصائيو لغة وكلام\n
+• أخصائيو سمع\n
+• معالجون مهنيون\n
+\nحتى للأطفال الأكبر: خدمات الدعم مهمة لجودة حياة الطفل.`
+  },
+  {
+    q: "قارن بين فكر جون ديوي وفكر ماريا منتسوري في التربية موضحاً أوجه التشابه والاختلاف.",
+    answer: `أوجه التشابه:\n
+• كلاهما يؤكد على الخبرة كأساس للتعلم\n
+• كلاهما يرفض التلقين القسري\n
+• كلاهما يهتم باهتمامات الطفل وميوله\n
+\nجون ديوي:\n
+• التربية هي الحياة ذاتها لا إعداداً لها\n
+• التربية عملية اجتماعية\n
+• يهتم بالنشاط الجماعي والتعاوني\n
+• الخبرة العلمية أساس التربية\n
+\nمنتسوري:\n
+• التعلم الذاتي (Auto-Education)\n
+• دور المربية = توفير الوسائل فقط دون تدخل\n
+• تربية الحواس محور أساسي\n
+• صممت وسائل تعليمية لا تزال تُستخدم حتى اليوم`
+  },
+  {
+    q: "اشرح كيف تؤثر العلاقة الزوجية بين الوالدين على تنشئة أطفالهم اجتماعياً ونفسياً.",
+    answer: `أثر العلاقة الزوجية الإيجابية:\n
+• تُشكّل ذاتاً إيجابية لدى الطفل\n
+• تنمي احترام الذات والثقة بالنفس\n
+• تعزز الاستقلال الذاتي\n
+• يعبّر الطفل عن قبوله لذاته وقدرته على المسؤولية\n
+\nأثر الخلافات الزوجية:\n
+• تنقل الشعور بعدم الأمان للطفل\n
+• تُشكّل ذاتاً سلبية\n
+• تُظهر أنماط سلوكية متناقضة وغير مقبولة اجتماعياً\n
+• عدم التوافق مع الآخرين\n
+\nالعوامل المؤثرة في العلاقة الزوجية:\n
+• توفير الاحتياجات المادية\n
+• الانسجام الفكري والعاطفي\n
+• التوافق على أساليب التربية\n
+• المحافظة على الرابط الرومانسي = حصن الأسرة`
+  }
+];
+
+// ===== RENDER QUESTIONS =====
+function renderTF() {
+  const container = document.getElementById('panel-tf');
+  container.innerHTML = tfQuestions.map((q, i) => `
+    <div class="q-card" id="tf-${i}">
+      <div class="q-header">
+        <span class="q-num">${i+1}</span>
+        <span class="q-diff diff-${q.diff}">${{easy:'سهل',medium:'متوسط',hard:'صعب',vhard:'صعب جداً'}[q.diff]}</span>
+        <span class="q-text">${q.q}</span>
+      </div>
+      <div class="tf-options">
+        <button class="tf-btn" onclick="answerTF(${i}, true, ${q.correct})">✅ صح</button>
+        <button class="tf-btn" onclick="answerTF(${i}, false, ${q.correct})">❌ غلط</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderMCQ() {
+  const container = document.getElementById('panel-mcq');
+  container.innerHTML = mcqQuestions.map((q, i) => `
+    <div class="q-card" id="mcq-${i}">
+      <div class="q-header">
+        <span class="q-num">${i+1}</span>
+        <span class="q-diff diff-${q.diff}">${{easy:'سهل',medium:'متوسط',hard:'صعب',vhard:'صعب جداً'}[q.diff]}</span>
+        <span class="q-text">${q.q}</span>
+      </div>
+      <div class="mcq-options">
+        ${q.opts.map((opt, j) => `
+          <button class="mcq-btn" onclick="answerMCQ(${i}, ${j}, ${q.correct})">
+            ${['أ','ب','ج','د'][j]}. ${opt}
+          </button>
+        `).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderEssay() {
+  const container = document.getElementById('panel-essay');
+  container.innerHTML = essayQuestions.map((q, i) => `
+    <div class="q-card">
+      <div class="q-header">
+        <span class="q-num">${i+1}</span>
+        <span class="q-diff diff-vhard">للمتفوقين</span>
+        <span class="q-text">${q.q}</span>
+      </div>
+      <button class="essay-toggle" onclick="toggleEssay(${i})">
+        👁️ اعرض النموذج الإجابي
+      </button>
+      <div class="essay-answer" id="essay-ans-${i}" style="white-space:pre-line">${q.answer}</div>
+    </div>
+  `).join('');
+}
+
+// ===== INTERACTIONS =====
+function answerTF(idx, userAnswer, correct) {
+  const qid = `tf-${idx}`;
+  if (answeredQuestions.has(qid)) return;
+  answeredQuestions.add(qid);
+  
+  const card = document.getElementById(qid);
+  const btns = card.querySelectorAll('.tf-btn');
+  
+  btns.forEach(btn => btn.disabled = true);
+  
+  const isCorrect = userAnswer === correct;
+  const selectedBtn = userAnswer ? btns[0] : btns[1];
+  const correctBtn = correct ? btns[0] : btns[1];
+  
+  if (isCorrect) {
+    selectedBtn.classList.add('correct');
+    addScore(10);
+    showToast('✅ إجابة صحيحة! +10 نقاط', 'success');
+    spawnConfetti();
+  } else {
+    selectedBtn.classList.add('wrong');
+    correctBtn.classList.add('correct');
+    showToast('❌ إجابة خاطئة!', 'error');
+  }
+}
+
+function answerMCQ(idx, selected, correct) {
+  const qid = `mcq-${idx}`;
+  if (answeredQuestions.has(qid)) return;
+  answeredQuestions.add(qid);
+  
+  const card = document.getElementById(qid);
+  const btns = card.querySelectorAll('.mcq-btn');
+  
+  btns.forEach(btn => btn.disabled = true);
+  
+  if (selected === correct) {
+    btns[selected].classList.add('correct');
+    addScore(15);
+    showToast('✅ ممتاز! +15 نقاط', 'success');
+    spawnConfetti();
+  } else {
+    btns[selected].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    showToast('❌ إجابة خاطئة! الإجابة الصحيحة باللون الأخضر', 'error');
+  }
+}
+
+function toggleEssay(idx) {
+  const ans = document.getElementById(`essay-ans-${idx}`);
+  const btn = ans.previousElementSibling;
+  if (ans.classList.contains('open')) {
+    ans.classList.remove('open');
+    btn.textContent = '👁️ اعرض النموذج الإجابي';
+  } else {
+    ans.classList.add('open');
+    btn.textContent = '🙈 أخفِ الإجابة';
+  }
+}
+
+function addScore(pts) {
+  score += pts;
+  document.getElementById('scoreCount').textContent = score;
+  updateStars();
+}
+
+function updateStars() {
+  const starEl = document.getElementById('starsDisplay');
+  const stars = Math.min(5, Math.floor(score / 50));
+  const filledStar = '⭐';
+  const emptyStar = '☆';
+  starEl.textContent = filledStar.repeat(stars) + emptyStar.repeat(5 - stars);
+}
+
+function switchTab(panel) {
+  document.querySelectorAll('.quiz-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.quiz-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(`panel-${panel}`).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// ===== MODAL =====
+function openLesson(id) {
+  const lesson = lessons[id];
+  const header = document.getElementById('modalHeader');
+  
+  document.getElementById('modalIcon').textContent = lesson.icon;
+  document.getElementById('modalTitle').textContent = lesson.title;
+  document.getElementById('modalBody').innerHTML = lesson.content + `
+    <button class="complete-btn" onclick="completeLesson(${id})">
+      ✅ أنهيت هذا الدرس — احسبه لي!
+    </button>
+  `;
+  
+  header.className = lesson.ocean ? 'modal-header ocean-header' : 'modal-header';
+  
+  document.getElementById('modalOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function completeLesson(id) {
+  if (!completedLessons.has(id)) {
+    completedLessons.add(id);
+    const card = document.getElementById(`card${id}`);
+    card.classList.add('completed');
+    addScore(20);
+    updateProgress();
+    showToast(`🎉 درس مكتمل! +20 نقاط (${completedLessons.size}/12)`, 'success');
+    spawnConfetti();
+  }
+  closeModalDirect();
+}
+
+function updateProgress() {
+  const total = 12;
+  const done = completedLessons.size;
+  const pct = (done / total) * 100;
+  document.getElementById('progressBar').style.width = pct + '%';
+  document.getElementById('progressText').textContent = done;
+}
+
+function closeModal(e) {
+  if (e.target === document.getElementById('modalOverlay')) {
+    closeModalDirect();
+  }
+}
+
+function closeModalDirect() {
+  document.getElementById('modalOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// ===== TOAST =====
+let toastTimer;
+function showToast(msg, type) {
+  const toast = document.getElementById('feedbackToast');
+  toast.textContent = msg;
+  toast.className = `feedback-toast ${type} show`;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toast.classList.remove('show');
+  }, 2500);
+}
+
+// ===== CONFETTI =====
+function spawnConfetti() {
+  const colors = ['#FFD60A','#52B788','#E76F51','#48CAE4','#7B2D8B'];
+  for (let i = 0; i < 20; i++) {
+    const piece = document.createElement('div');
+    piece.className = 'confetti-piece';
+    piece.style.cssText = `
+      left: ${Math.random() * 100}vw;
+      top: -20px;
+      background: ${colors[Math.floor(Math.random() * colors.length)]};
+      animation-duration: ${1.5 + Math.random()}s;
+      animation-delay: ${Math.random() * 0.5}s;
+      transform: rotate(${Math.random() * 360}deg);
+      width: ${6 + Math.random() * 8}px;
+      height: ${6 + Math.random() * 8}px;
+      border-radius: ${Math.random() > 0.5 ? '50%' : '2px'};
+    `;
+    document.body.appendChild(piece);
+    setTimeout(() => piece.remove(), 3000);
+  }
+}
+
+// ===== INIT =====
+renderTF();
+renderMCQ();
+renderEssay();
+</script>
+</body>
+</html>
